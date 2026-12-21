@@ -1235,6 +1235,29 @@
     - prototype
     - approval
 
+- name: ops0-ai/oxid
+  url: https://github.com/ops0-ai/oxid
+  category: community-agent-skills
+  type: skill
+  framework: skills + Terraform/OpenTofu providers
+  primary_language: Rust
+  cloud_provider: multi-cloud
+  use_cases:
+    - terraform-and-opentofu-plan-and-apply
+    - concurrent-agent-applies
+    - run-provenance-and-audit
+  action_level: write-capable
+  human_approval: true
+  evidence_tracing: "yes"
+  maturity: active-oss
+  risk_notes: "Apply and destroy change live cloud resources with whatever provider credentials the agent's environment holds. The bundled Claude Code skill requires a saved plan that a human approved before apply, and -input=false refuses apply or destroy without -auto-approve, but these are instructions and flags, not a credential boundary. Use separate read-only credentials for plan and scoped write credentials for apply. Self-submitted by the vendor (ops0)."
+  operator_note: "Apache-2.0 Rust engine that runs existing Terraform and OpenTofu configurations with a versioned state row and lock per resource (SQLite or PostgreSQL), refuses stale plans, records which person, CI job or AI agent started each run and why, exposes read-only SQL over state and history, and exports OpenTelemetry traces and audit events. Ships a Claude Code skill and a Codex AGENTS.md."
+  labels:
+    - prototype
+    - approval
+    - evidence
+    - write
+
 - name: newrelic/mcp-server
   url: https://github.com/newrelic/mcp-server
   category: official-sre-mcp-servers
