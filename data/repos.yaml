@@ -1862,8 +1862,8 @@
   human_approval: false
   evidence_tracing: none
   maturity: prototype
-  risk_notes: Proprietary hosted public endpoint (source not published, no SLA or third-party source audit); only user-submitted OIDs, MIB queries, or error codes are sent to zerolog.ch; outputs should be verified against primary vendor MIBs and advisories; no write operations or credentials required.
-  operator_note: Zero-auth read-only Streamable HTTP MCP server (https://infrastructure-reference.zerolog.ch/mcp) exposing 5 reference tools for SNMP OIDs, MIB searches, vendor error codes, and hardware events.
+  risk_notes: Proprietary hosted public endpoint (source not published, no SLA or third-party source audit); only user-submitted OIDs, MIB queries, or error codes are sent to zerolog.ch; 18 of 19 error-code namespaces were withdrawn on 2026-12-22 because entries did not match their original sources, and only Dell iDRAC codes are published; outputs should be verified against primary vendor MIBs and advisories; no write operations or credentials required.
+  operator_note: Zero-auth read-only Streamable HTTP MCP server (https://infrastructure-reference.zerolog.ch/mcp) exposing 5 reference tools for SNMP OIDs, MIB searches, and Dell iDRAC event codes.
   labels:
     - prototype
     - mcp

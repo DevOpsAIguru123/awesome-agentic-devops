@@ -285,7 +285,7 @@ The source of truth is [data/repos.yaml](data/repos.yaml). The catalog combines 
 | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | prototype<br>approval | Community draw.io skill for natural-language diagram generation, visual self-checking, and exports. |
 | [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | prod<br>mcp<br>approval<br>evidence<br>write | Community-maintained Containers org MCP server for Kubernetes and OpenShift with direct Kubernetes API access, multi-cluster support, read-only mode, and a read-only production setup guide. |
 | [skyhook-io/radar](https://github.com/skyhook-io/radar) | prod<br>mcp<br>approval<br>evidence<br>write | Community open-source Kubernetes UI with a built-in MCP server: read-only cluster/topology/event queries plus RBAC-scoped write and GitOps/Helm tools for AI-assisted operations. |
-| [ZeroLog Infrastructure Reference MCP](https://infrastructure-reference.zerolog.ch/) | prototype<br>mcp | Zero-auth read-only Streamable HTTP MCP server (`https://infrastructure-reference.zerolog.ch/mcp`) exposing 5 reference tools for SNMP OIDs, MIB searches, vendor error codes, and hardware events. |
+| [ZeroLog Infrastructure Reference MCP](https://infrastructure-reference.zerolog.ch/) | prototype<br>mcp | Zero-auth read-only Streamable HTTP MCP server (`https://infrastructure-reference.zerolog.ch/mcp`) exposing 5 reference tools for SNMP OIDs, MIB searches, and Dell iDRAC event codes. |
 
 ## How to contribute
 
