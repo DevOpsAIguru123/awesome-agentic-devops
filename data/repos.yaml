@@ -1386,14 +1386,14 @@
   cloud_provider: Depot
   use_cases:
     - build-failure-investigation
-    - ci-run-inspection-and-retry
+    - ci-run-control
     - build-and-ci-usage-analysis
   action_level: write-capable
   human_approval: unknown
   evidence_tracing: unknown
   maturity: production-adjacent
-  risk_notes: "Exposes build logs, CI logs, and usage data for the organization chosen at OAuth sign-in, and can retry failed CI jobs and send feedback to Depot support; no server-side approval gate is documented, so keep client permission prompts on for those actions."
-  operator_note: "Official Depot hosted MCP server for container build and CI failure diagnosis, logs, job retries, and usage analysis; requires an account on Depot's commercial service."
+  risk_notes: "Write tools can start, cancel, and retry CI runs, reset build caches, and change or delete projects, registry images, API tokens, OIDC trust policies, and CI secrets in the organization chosen at OAuth sign-in. No server-side approval gate is documented; keep client permission prompts on for write tools."
+  operator_note: "Official Depot hosted MCP server for container build and CI failure diagnosis, logs, CI run control, project management, and usage analysis; requires an account on Depot's commercial service."
   labels:
     - prod
     - mcp
