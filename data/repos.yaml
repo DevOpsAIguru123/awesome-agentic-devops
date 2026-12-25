@@ -1377,6 +1377,28 @@
     - approval
     - evidence
 
+- name: Depot MCP server docs
+  url: https://depot.dev/docs/mcp
+  category: official-ci-cd-mcp-servers
+  type: hosted-mcp-server
+  framework: MCP
+  primary_language: unknown
+  cloud_provider: Depot
+  use_cases:
+    - build-failure-investigation
+    - ci-run-inspection-and-retry
+    - build-and-ci-usage-analysis
+  action_level: write-capable
+  human_approval: unknown
+  evidence_tracing: unknown
+  maturity: production-adjacent
+  risk_notes: "Exposes build logs, CI logs, and usage data for the organization chosen at OAuth sign-in, and can retry failed CI jobs and send feedback to Depot support; no server-side approval gate is documented, so keep client permission prompts on for those actions."
+  operator_note: "Official Depot hosted MCP server for container build and CI failure diagnosis, logs, job retries, and usage analysis; requires an account on Depot's commercial service."
+  labels:
+    - prod
+    - mcp
+    - write
+
 - name: harness/mcp-server
   url: https://github.com/harness/mcp-server
   category: official-ci-cd-mcp-servers
