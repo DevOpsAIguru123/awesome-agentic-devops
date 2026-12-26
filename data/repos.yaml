@@ -1846,3 +1846,22 @@
     - mcp
     - approval
     - write
+- name: z99wE/soloknuckle
+  url: https://github.com/z99wE/soloknuckle
+  category: community-mcp-servers
+  type: mcp-server
+  framework: MCP + CLI + pre-commit hook + GitHub Action
+  primary_language: TypeScript
+  cloud_provider: none
+  use_cases:
+    - ai-coding-guardrails
+    - secret-leak-prevention
+    - pre-commit-hygiene
+  action_level: read-only
+  human_approval: false
+  evidence_tracing: partial
+  maturity: active-oss
+  risk_notes: "Reads local staged diffs and project files without cloud credentials; false positives can interrupt commits, so review findings before skipping checks or force-pushing."
+  operator_note: "Community open-source (ISC) MCP server and local CLI hygiene gate that scans staged diffs for leaked secrets, risky patterns, and missing lint/typecheck/test/accessibility gates before AI-assisted changes are pushed."
+  labels:
+    - mcp
