@@ -1751,6 +1751,29 @@
     - approval
     - write
 
+
+- name: apidly-ltd/apidly-mcp
+  url: https://github.com/apidly-ltd/apidly-mcp
+  category: official-cloud-mcp-servers
+  type: mcp-server
+  framework: MCP
+  primary_language: JavaScript
+  cloud_provider: Apidly
+  use_cases:
+    - gpu-server-management
+    - spend-and-usage-monitoring
+    - serverless-gpu-endpoints
+  action_level: write-capable
+  human_approval: true
+  evidence_tracing: none
+  maturity: prototype
+  risk_notes: "Read-only by default; with --allow-writes it can launch, stop and destroy GPU servers that bill per second. Spend and stop tools need confirm, destroy needs the exact server name, and launches are capped by --max-hourly-usd and --max-launches. Use a scoped API key."
+  operator_note: "Apache-2.0 stdio MCP server for the Apidly Cloud API: price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules."
+  labels:
+    - prototype
+    - mcp
+    - approval
+    - write
 - name: cisco-ai-defense/mcp-scanner
   url: https://github.com/cisco-ai-defense/mcp-scanner
   category: official-security-mcp-servers
