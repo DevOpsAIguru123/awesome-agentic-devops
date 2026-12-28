@@ -8,7 +8,7 @@ A curated, **official-first** catalog of MCP servers, agent skills, AI agents, f
 
 Most agent lists stop at discovery. This one is built for operators:
 
-- **Official-first, community-inclusive** — 80 entries organized into 15 catalog sections; official vendor and project resources are prioritized, while community-driven entries are separated in a dedicated [community section](#community-discovery-and-skills).
+- **Official-first, community-inclusive** — 81 entries organized into 15 catalog sections; official vendor and project resources are prioritized, while community-driven entries are separated in a dedicated [community section](#community-discovery-and-skills).
 - **Scored, not just listed** — every entry records action capability, human-approval controls, tracing evidence, maturity, and operational risk ([how entries are scored](docs/scoring.md)).
 - **Audited by CI** — GitHub repository entries are checked weekly for reachability, archived status, and stale push activity; non-GitHub documentation links are outside this automated check and require curator review.
 - **Installable, not just readable** — [one command](#install-skills-into-your-coding-agent) installs hundreds of skills from cataloged Google, Microsoft, Azure, Azure DevOps, and Harness sources — plus a separate community set — into Claude Code, Cursor, Codex, VS Code, or Antigravity.
@@ -96,6 +96,7 @@ New catalog entries appear below; notable non-entry changes (formatting, labels,
 | 2026-07-23 | [Honeycomb MCP docs](https://docs.honeycomb.io/integrations/mcp/) | SRE / Honeycomb observability |
 | 2026-07-22 | [docker/hub-mcp](https://github.com/docker/hub-mcp) | DevOps / Docker Hub container workflows |
 | 2026-07-22 | [digitalocean-labs/mcp-digitalocean](https://github.com/digitalocean-labs/mcp-digitalocean) | Cloud / DigitalOcean |
+| [apidly-ltd/apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | prototype<br>mcp<br>approval<br>write | Apache-2.0 stdio MCP server for the Apidly Cloud API: price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules. |
 | 2026-07-22 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | Data platform / database toolbox |
 | 2026-07-22 | [dbt-labs/dbt-mcp](https://github.com/dbt-labs/dbt-mcp) | Data platform / dbt |
 | 2026-07-22 | [bytebase/dbhub](https://github.com/bytebase/dbhub) | Data platform / independent-vendor DBHub SQL MCP |
