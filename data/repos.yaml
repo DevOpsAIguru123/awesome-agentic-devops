@@ -1151,6 +1151,26 @@
     - evidence
     - write
 
+- name: cheaper-inference/reduce-ai-costs
+  url: https://github.com/cheaper-inference/reduce-ai-costs
+  category: official-finops-mcp-servers
+  type: mcp-server
+  framework: MCP (stdio)
+  primary_language: JavaScript
+  cloud_provider: Cheaper Inference
+  use_cases:
+    - inference-cost-estimation
+    - model-usage-inventory
+  action_level: read-only
+  human_approval: false
+  evidence_tracing: partial
+  maturity: prototype
+  risk_notes: "The MCP client sees model IDs, endpoints and cost summaries. Scope --root and --usage to approved inputs. Pricing fetches the public catalog unless --catalog is supplied. Use --scan-only for offline inventory. Price matches do not establish runtime compatibility."
+  operator_note: "Use an application's recorded token counts and a local price snapshot to estimate what the same models would cost on Cheaper Inference."
+  labels:
+    - prototype
+    - mcp
+
 - name: rohitg00/awesome-devops-mcp-servers
   url: https://github.com/rohitg00/awesome-devops-mcp-servers
   category: community-discovery

@@ -8,7 +8,7 @@ A curated, **official-first** catalog of MCP servers, agent skills, AI agents, f
 
 Most agent lists stop at discovery. This one is built for operators:
 
-- **Official-first, community-inclusive** — 80 entries organized into 15 catalog sections; official vendor and project resources are prioritized, while community-driven entries are separated in a dedicated [community section](#community-discovery-and-skills).
+- **Official-first, community-inclusive** — 81 entries organized into 15 catalog sections; official vendor and project resources are prioritized, while community-driven entries are separated in a dedicated [community section](#community-discovery-and-skills).
 - **Scored, not just listed** — every entry records action capability, human-approval controls, tracing evidence, maturity, and operational risk ([how entries are scored](docs/scoring.md)).
 - **Audited by CI** — GitHub repository entries are checked weekly for reachability, archived status, and stale push activity; non-GitHub documentation links are outside this automated check and require curator review.
 - **Installable, not just readable** — [one command](#install-skills-into-your-coding-agent) installs hundreds of skills from cataloged Google, Microsoft, Azure, Azure DevOps, and Harness sources — plus a separate community set — into Claude Code, Cursor, Codex, VS Code, or Antigravity.
@@ -274,6 +274,7 @@ The source of truth is [data/repos.yaml](data/repos.yaml). The catalog combines 
 | Repo | Labels | Operator note |
 | --- | --- | --- |
 | [vantage-sh/vantage-mcp-server](https://github.com/vantage-sh/vantage-mcp-server) | prod<br>mcp<br>approval<br>evidence<br>write | Official Vantage MCP server for natural-language FinOps workflows over Vantage cloud spend, budgets, anomalies, reports, and provider resources. |
+| [cheaper-inference/reduce-ai-costs](https://github.com/cheaper-inference/reduce-ai-costs) | prototype<br>mcp | Use an application's recorded token counts and a local price snapshot to estimate what the same models would cost on Cheaper Inference. |
 
 ### Community Discovery and Skills
 
